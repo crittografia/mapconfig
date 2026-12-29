@@ -3,40 +3,30 @@
         "name": "italy.png",
         "x": 1004,
         "y": -10297,
-        "width": 2736,
-        "height": 3150,
         "sectors": "false"
     },
     "greece": {
         "name": "greece.png",
         "x": 3334,
         "y": -8928,
-        "width": 2134,
-        "height": 2069,
         "sectors": "false"
     },
     "albania": {
         "name": "albania.png",
         "x": 3424,
         "y": -8545,
-        "width": 279,
-        "height": 278,
         "sectors": "false"
     },
     "iraq": {
         "name": "iraq.png",
         "x": 6243,
         "y": -7727,
-        "width": 3056,
-        "height": 2924,
         "sectors": "false"
     },
     "serbalb": {
         "name": "serbalb.png",
         "x": 3428,
         "y": -8926,
-        "width": 338,
-        "height": 458,
         "sectors": "false"
     }
 }
